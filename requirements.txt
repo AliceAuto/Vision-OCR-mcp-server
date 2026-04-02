@@ -2,3 +2,4 @@ mcp
 zhipuai
 Pillow
 sniffio
+PyMuPDF
