@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .env
+_ocr_test.png
+.DS_Store
+Thumbs.db
