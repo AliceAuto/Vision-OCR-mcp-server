@@ -1,3 +1,4 @@
 mcp
 zhipuai
 Pillow
+sniffio

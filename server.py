@@ -53,12 +53,6 @@ def _get_api_key() -> str:
     return api_key
 
 
-def _build_image_data_url(path: Path, b64: str) -> str:
-    suffix = path.suffix.lower().lstrip(".")
-    mime = "jpeg" if suffix in {"jpg", "jpeg"} else suffix
-    return f"data:image/{mime};base64,{b64}"
-
-
 def _compress_to_limit(path: Path) -> bytes:
     image = Image.open(path)
     if image.mode not in {"RGB", "L"}:
